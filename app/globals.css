@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.game-card {
+  @apply rounded-2xl border border-white/60 bg-white/80 p-6 shadow-soft backdrop-blur transition duration-300 hover:-translate-y-1 hover:shadow-xl;
+}
+
+.page-shell {
+  @apply min-h-screen bg-[radial-gradient(circle_at_top_left,_#eef2ff_0%,_#f8fafc_45%,_#ffffff_100%)];
+}
+
+.hero-panel {
+  @apply relative overflow-hidden rounded-3xl border border-white/70 bg-white/80 p-8 shadow-soft backdrop-blur sm:p-12;
+}
+
+.hero-panel::before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.2), transparent 70%);
+  top: -80px;
+  right: -60px;
+  pointer-events: none;
+}
+
+.hero-panel::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.18), transparent 70%);
+  bottom: -70px;
+  left: -40px;
+  pointer-events: none;
+}
