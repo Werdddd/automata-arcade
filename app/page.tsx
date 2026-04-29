@@ -10,7 +10,7 @@ const games = [
     logoSrc: "/assets/moore.png"
   },
   {
-    title: "Laser Security System (Mealy Machine)",
+    title: "Vending Machine Simulator (Mealy Machine)",
     description: "Navigate a system that reacts instantly to your actions",
     href: "/mealy",
     logoSrc: "/assets/mealy.png"
